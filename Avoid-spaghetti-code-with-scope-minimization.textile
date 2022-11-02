@@ -3,7 +3,6 @@ Let’s see some recommendations on how to prevent the phenomenon of spaghetti c
 Our aim will be reducing to the minimum possible the portion of code where our variables are visible over the source code, namely reducing the scope of variables.
 
 Scope minimization is the process of structuring code in such a way that it’s easy to:
-
 declare variables that have minimal scope, and
 assign variables with data that have minimal scope.
 As a matter of fact, it’s the code structure that defines the visibility of variables.
@@ -34,7 +33,6 @@ Complementary, a variable is not visible in the portion of code that lies:
 before the variable’s declaration, and
 after the end of the variable’s declaration block.
 RECOMMENDATIONS
-
 R1. Never use global variables
 R2. Declare single-purpose variables
 R3. Declare variables close to their use
@@ -42,9 +40,7 @@ R4. Keep code blocks small
 R5. Use variables close to their declaration
 R6. Use no more than two nesting levels
 R1. Never use global variables
-
 Never declare or use global variables as they make code a lot more difficult to read, maintain and test. See “global variables are bad”.
-
 Their use increases the occurrences of problematic side effects, which often lead to programming errors that are not easy to identify and fix.
 
 The fewer the statements over the program that could erroneously assign variables, the better.
