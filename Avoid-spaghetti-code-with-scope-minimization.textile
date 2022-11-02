@@ -1,3 +1,13 @@
+SUMMARY:
+R1. Never use global variables
+R2. Declare single-purpose variables
+R3. Declare variables close to their use
+R4. Keep code blocks small
+R5. Use variables close to their declaration
+R6. Use no more than two nesting levels
+================================================
+
+
 Let’s see some recommendations on how to prevent the phenomenon of spaghetti code just by minimizing the visibility of variables.
 
 Our aim will be reducing to the minimum possible the portion of code where our variables are visible over the source code, namely reducing the scope of variables.
