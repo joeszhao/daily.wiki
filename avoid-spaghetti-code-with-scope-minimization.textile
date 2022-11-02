@@ -34,6 +34,7 @@ Complementary, a variable is not visible in the portion of code that lies:
 before the variable’s declaration, and
 after the end of the variable’s declaration block.
 RECOMMENDATIONS
+
 R1. Never use global variables
 R2. Declare single-purpose variables
 R3. Declare variables close to their use
@@ -41,6 +42,7 @@ R4. Keep code blocks small
 R5. Use variables close to their declaration
 R6. Use no more than two nesting levels
 R1. Never use global variables
+
 Never declare or use global variables as they make code a lot more difficult to read, maintain and test. See “global variables are bad”.
 
 Their use increases the occurrences of problematic side effects, which often lead to programming errors that are not easy to identify and fix.
