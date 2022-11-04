@@ -1,0 +1,13 @@
+1. using descriptive names
+2.using empty lines to create readable code
+3.not sending more than three parameters to a function
+4.the function must perform only one task
+5.functions must be short
+6.recucing the numbers of characters in a line
+7.the use of comments
+8.creating descriptive messages for commits
+9.using unit tests and practicing test-driven development
+10. learning design patters
+===============================
+https://technologywolf.net/the-top-10-tips-to-write-clean-code/
+
